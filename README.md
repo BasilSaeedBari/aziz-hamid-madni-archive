@@ -26,6 +26,7 @@ This archive preserves a book-length bilingual collection of the primary poetry,
 ### 1. Biography, Family Lineage & Profile | سوانح حیات، خاندانی شجرہ اور تعارف
 - [English Biography & Timeline](./01_Biography_and_Profile/biography_en.md)
 - [Urdu Biography & Profile (اردو سوانح حیات)](./01_Biography_and_Profile/biography_ur.md)
+- [Why Aziz Hamid Madni Matters: Literary Stature, Acclaim & Legacy](./01_Biography_and_Profile/why_aziz_hamid_madni_matters.md)
 - [Family Lineage & PIB Colony Heritage (Aziz Hamid Madni — Akhtar Saeed Hamid — Dr. Zafar Saeed Saify — Azfar Saeed Aazmi — Dr. Qurratulain Tariq — Basil Saeed Bari)](./01_Biography_and_Profile/family_lineage_and_heritage.md)
 - [Verified Sources & References](./01_Biography_and_Profile/sources_and_references.md)
 
