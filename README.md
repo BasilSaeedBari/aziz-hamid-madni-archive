@@ -27,7 +27,7 @@ This archive preserves a book-length bilingual collection of the primary poetry,
 - [English Biography & Timeline](./01_Biography_and_Profile/biography_en.md)
 - [Urdu Biography & Profile (اردو سوانح حیات)](./01_Biography_and_Profile/biography_ur.md)
 - [Why Aziz Hamid Madni Matters: Literary Stature, Acclaim & Legacy](./01_Biography_and_Profile/why_aziz_hamid_madni_matters.md)
-- [Family Lineage & PIB Colony Heritage (Aziz Hamid Madni — Akhtar Saeed Hamid — Dr. Zafar Saeed Saify — Azfar Saeed Aazmi — Dr. Qurratulain Tariq — Basil Saeed Bari)](./01_Biography_and_Profile/family_lineage_and_heritage.md)
+- [Family Lineage & PIB Colony Heritage (Aziz Hamid Madni — Saeed Hamid — Akhtar Saeed Hamid — Dr. Zafar Saeed Saify — Azfar Saeed Aazmi — Dr. Qurratulain Tariq — Basil Saeed Bari)](./01_Biography_and_Profile/family_lineage_and_heritage.md)
 - [Verified Sources & References](./01_Biography_and_Profile/sources_and_references.md)
 
 ### 2. Ghazals (43 Ghazals, 354 Couplets) | غزلیات
@@ -67,6 +67,12 @@ This archive preserves a book-length bilingual collection of the primary poetry,
 ### 7. Ideological & Literary Comparative Analysis (15 APA-Cited Essays) | فکری و ادبی تقابلی مطالعہ
 - [Comparative Analysis Master Index](./07_Ideological_and_Literary_Analysis/INDEX.md) — 15 standalone essays exploring Aziz Hamid Madni's poetry alongside Basil's reflections (*Writings* & *Reflection on Aziz Hamid Madni*), 8 contemporary ideologies ([Fascism](./07_Ideological_and_Literary_Analysis/Fascism.md), [Neoliberalism](./07_Ideological_and_Literary_Analysis/Neoliberalism.md), [Hedonism](./07_Ideological_and_Literary_Analysis/Hedonism.md), [Technofeudalism](./07_Ideological_and_Literary_Analysis/Technofeudalism.md), [Cyberpunk](./07_Ideological_and_Literary_Analysis/Cyberpunk.md), [Solarpunk](./07_Ideological_and_Literary_Analysis/Solarpunk.md), [Ecosocialism](./07_Ideological_and_Literary_Analysis/Ecosocialism.md), [Degrowth](./07_Ideological_and_Literary_Analysis/Degrowth.md)), and 7 books ([*1984*](./07_Ideological_and_Literary_Analysis/1984.md), [*Animal Farm*](./07_Ideological_and_Literary_Analysis/Animal_Farm.md), [*Fahrenheit 451*](./07_Ideological_and_Literary_Analysis/Fahrenheit_451.md), [*Brave New World*](./07_Ideological_and_Literary_Analysis/Brave_New_World.md), [*To Kill a Mockingbird*](./07_Ideological_and_Literary_Analysis/To_Kill_a_Mockingbird.md), [*Amusing Ourselves to Death*](./07_Ideological_and_Literary_Analysis/Amusing_Ourselves_to_Death.md), [*Technopoly*](./07_Ideological_and_Literary_Analysis/Technopoly.md)).
 
-### 8. Reproducible Scripts & Raw Data | اسکرپٹس اور خام ڈیٹا
+### 8. Standalone Research Essays & Author Reflections | تحقیقی مقالات اور ذاتی تاثرات
+- [Staying Awake in a City of Lies: The Thought and Artistry of Aziz Hamid Madni (English, ~1,500 words, APA-cited)](./08_Essays/Aziz_Hamid_Madni_Thought_and_Artistry_EN.md)
+- Author's Personal Reflections & Writings (Basil Saeed Bari):
+  - [Writings](./08_Essays/author_reflections/Writings.md) (also published at https://home.basilsaeedbari.com)
+  - [Reflection on Aziz Hamid Madni](./08_Essays/author_reflections/Reflection_on_Aziz_Hamid_Madni.md)
+
+### 9. Reproducible Scripts & Raw Data | اسکرپٹس اور خام ڈیٹا
 - [fetch_rekhta.ps1](./scripts/fetch_rekhta.ps1) — Reproducible PowerShell 5.1 Rekhta scraper
 - [build_archive.ps1](./scripts/build_archive.ps1) — Bilingual Markdown generator

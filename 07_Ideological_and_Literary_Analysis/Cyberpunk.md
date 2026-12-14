@@ -65,17 +65,17 @@ Cyberpunk strictly requires cybernetic technology, virtual reality, corporate me
 
 ## 5. Dialogue with Contemporary Reflection (Basil's Perspective)
 
-Basil lives directly inside the "high-tech, low-life" contradiction that Madni only prefigured atmospherically. In *Writings.md*, Basil contrasts the hyper-connected simulation of elite global engineering—kids building robotic arms and optimization algorithms in rich labs—with the tactile scarcity of Karachi's physical streets: *"living in Pakistan, you would be lucky to even find a yesteryears screw let alone this year's circuits"* (Basil, n.d.-a, Entry 4). Walking through a chaotic clothes market to track down a single mechanical bearing from an 85-year-old German-trained PhD in a 3-by-5-foot cubbyhole reads like a quintessential South Asian cyberpunk vignette—except stripped of neon glamour and grounded in human grief (Basil, n.d.-a, Entry 4).
+Basil lives directly inside the "high-tech, low-life" contradiction that Madni only prefigured atmospherically. In *Writings.md*, Basil contrasts the hyper-connected simulation of elite global engineering—kids building robotic arms and optimization algorithms in rich labs—with the tactile scarcity of Karachi's physical streets: *"living in Pakistan, you would be lucky to even find a yesteryears screw let alone this year's circuits"* (Bari, n.d.-a, Entry 4). Walking through a chaotic clothes market to track down a single mechanical bearing from an 85-year-old German-trained PhD in a 3-by-5-foot cubbyhole reads like a quintessential South Asian cyberpunk vignette—except stripped of neon glamour and grounded in human grief (Bari, n.d.-a, Entry 4).
 
-Meanwhile, Basil documents how digital reality itself now mimics cyberpunk's neural steering: algorithmic feeds shaping exam outcomes within 2% error, and youth told not to ask *"AI to think for me"* (Basil, n.d.-a, Entries 8, 15). Read together, Madni supplies the nocturnal urban dread of Karachi's silent alleys, while Basil supplies the 2020s reality of circuits, AI, and scarcity colliding inside those same streets (Basil, n.d.-b).
+Meanwhile, Basil documents how digital reality itself now mimics cyberpunk's neural steering: algorithmic feeds shaping exam outcomes within 2% error, and youth told not to ask *"AI to think for me"* (Bari, n.d.-a, Entries 8, 15). Read together, Madni supplies the nocturnal urban dread of Karachi's silent alleys, while Basil supplies the 2020s reality of circuits, AI, and scarcity colliding inside those same streets (Bari, n.d.-b).
 
 ---
 
 ## References
 
-Basil. (n.d.-a). *Writings* [Unpublished manuscript].
+Bari, B. S. (n.d.-a). *Writings*. https://home.basilsaeedbari.com
 
-Basil. (n.d.-b). *Reflection on Aziz Hamid Madni* [Unpublished manuscript].
+Bari, B. S. (n.d.-b). *Reflection on Aziz Hamid Madni*. GitHub. https://github.com/BasilSaeedBari/aziz-hamid-madni-archive/blob/main/08_Essays/author_reflections/Reflection_on_Aziz_Hamid_Madni.md
 
 Encyclopedia Sindhiana. (n.d.). *Aziz Hamid Madni* (Entry No. 19144). Sindhi Language Authority. https://encyclopediasindhiana.org/article.php?Dflt=%D8%B9%D8%B2%D9%8A%D8%B2%20%D8%AD%D8%A7%D9%85%D8%AF%20%D9%85%D8%AF%D9%86%D9%8A
 

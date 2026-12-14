@@ -1,7 +1,7 @@
 # Aziz Hamid Madni and Fascism
 
 **Connection Assessment:** **Strong / Blatant (Historically Grounded Critique of Authoritarianism and Ideological Uniformity)**  
-While Aziz Hamid Madni (1922–1991) never wrote ideological tracts using the clinical European taxonomy of fascism, his poetry—particularly collections written across Pakistan's recurring martial-law regimes and culminating in *Nakhl-e-Guman* (1983)—contains blatant, sustained indictments of authoritarian surveillance, the violent silencing of writers, weaponized religious orthodoxy, and public complicity in state bloodshed (Basil, n.d.-b; Madni, 1983/2013). Read alongside twentieth-century political theory on fascism, Madni's ghazals and nazms dissect the exact psychological and civic anatomy through which authoritarian power turns citizens into obedient onlookers.
+While Aziz Hamid Madni (1922–1991) never wrote ideological tracts using the clinical European taxonomy of fascism, his poetry—particularly collections written across Pakistan's recurring martial-law regimes and culminating in *Nakhl-e-Guman* (1983)—contains blatant, sustained indictments of authoritarian surveillance, the violent silencing of writers, weaponized religious orthodoxy, and public complicity in state bloodshed (Bari, n.d.-b; Madni, 1983/2013). Read alongside twentieth-century political theory on fascism, Madni's ghazals and nazms dissect the exact psychological and civic anatomy through which authoritarian power turns citizens into obedient onlookers.
 
 ---
 
@@ -15,7 +15,7 @@ Crucially, both Paxton (2004) and Eco (1995) emphasize that authoritarianism rar
 
 ## 2. Historical Context: Madni's World (1922–1991)
 
-Born in Raipur in 1922 and migrating to Karachi in February 1948, Madni lived through three intersecting crises of state power: late colonial rule, the bureaucratic-authoritarian consolidation of the Pakistani state in the 1950s and 1960s, the trauma of 1971, and finally General Zia-ul-Haq's martial-law regime (1977–1988) (Basil, n.d.-b; *Encyclopedia Sindhiana*, n.d.). As a senior broadcaster and administrator at Radio Pakistan (1950–1982), Madni operated directly inside the state's official communications apparatus (*Encyclopedia Sindhiana*, n.d.; *Daily Pakistan*, 2016). He witnessed firsthand how official narratives could falsify reality, how state-enforced "Islamization" weaponized labels of faith and heresy (*kufr-o-din*), and how censorship, public floggings, political executions, and rising urban violence in Karachi narrowed the space for dissent (Basil, n.d.-b).
+Born in Raipur in 1922 and migrating to Karachi in February 1948, Madni lived through three intersecting crises of state power: late colonial rule, the bureaucratic-authoritarian consolidation of the Pakistani state in the 1950s and 1960s, the trauma of 1971, and finally General Zia-ul-Haq's martial-law regime (1977–1988) (Bari, n.d.-b; *Encyclopedia Sindhiana*, n.d.). As a senior broadcaster and administrator at Radio Pakistan (1950–1982), Madni operated directly inside the state's official communications apparatus (*Encyclopedia Sindhiana*, n.d.; *Daily Pakistan*, 2016). He witnessed firsthand how official narratives could falsify reality, how state-enforced "Islamization" weaponized labels of faith and heresy (*kufr-o-din*), and how censorship, public floggings, political executions, and rising urban violence in Karachi narrowed the space for dissent (Bari, n.d.-b).
 
 ---
 
@@ -65,7 +65,7 @@ And in the ghazal's closing couplet (*maqta*), Madni strips away the alibi of th
 > That not even word of it reached your street is a lie, a lie!)  
 > — (Madni, 1983/2013, p. 383; Madni, n.d., Ghazal 9, Couplet 8)
 
-As Paxton (2004) argues, fascist and proto-fascist systems rely on passive public acquiescence and the normalization of cruelty. Madni's *maqtal* (execution ground) is not an abstract classical trope; in 1983 Pakistan, it indicted both authoritarian rulers and the insulated classes who feigned ignorance (Basil, n.d.-b).
+As Paxton (2004) argues, fascist and proto-fascist systems rely on passive public acquiescence and the normalization of cruelty. Madni's *maqtal* (execution ground) is not an abstract classical trope; in 1983 Pakistan, it indicted both authoritarian rulers and the insulated classes who feigned ignorance (Bari, n.d.-b).
 
 ### C. Surveillance, Police Patrols, and Corrupt Journalism
 
@@ -111,17 +111,17 @@ Intellectual honesty requires drawing clear boundaries. Madni's Pakistan—despi
 
 ## 5. Dialogue with Contemporary Reflection (Basil's Perspective)
 
-In Basil's writings and reflections, Madni's anti-authoritarian grammar reappears almost verbatim inside 2020s Pakistani political and social life (Basil, n.d.-a, n.d.-b). Where Madni exposed *ghalat-bayan faza* (a false-narrating atmosphere) and the *maqtal* ignored by insulated streets (Madni, 1983/2013, p. 383), Basil satirizes state and patriarchal power manufacturing enemies abroad to distract from domestic decay: *"I'll pretend to sacrifice, I'll paint them as the enemy, I'll wound them, rule them, crown myself their authority... And I — I'll bomb Afghanistan, because a good enough fire is the best way to make you forget what's burning at home"* (Basil, n.d.-a, Entry 13). Likewise, Basil explicitly links Eco-like and Orwellian manipulation to modern Pakistani society's weaponization of religion (*"religion is not flawed, it is us who have made it embarrassing manipulative"*) and its habit of labeling dissenters as *"a Heretic, a madman"* (Basil, n.d.-a, Entry 16).
+In Basil's writings and reflections, Madni's anti-authoritarian grammar reappears almost verbatim inside 2020s Pakistani political and social life (Bari, n.d.-a, n.d.-b). Where Madni exposed *ghalat-bayan faza* (a false-narrating atmosphere) and the *maqtal* ignored by insulated streets (Madni, 1983/2013, p. 383), Basil satirizes state and patriarchal power manufacturing enemies abroad to distract from domestic decay: *"I'll pretend to sacrifice, I'll paint them as the enemy, I'll wound them, rule them, crown myself their authority... And I — I'll bomb Afghanistan, because a good enough fire is the best way to make you forget what's burning at home"* (Bari, n.d.-a, Entry 13). Likewise, Basil explicitly links Eco-like and Orwellian manipulation to modern Pakistani society's weaponization of religion (*"religion is not flawed, it is us who have made it embarrassing manipulative"*) and its habit of labeling dissenters as *"a Heretic, a madman"* (Bari, n.d.-a, Entry 16).
 
-Both writers arrive at the same bleak yet clarifying conclusion: authoritarianism survives not merely because rulers hold daggers beneath their sleeves (*dashna tah-e-astin*), but because ordinary citizens accept *"the lie — the one that is obviously true, duhh"* and pretend the scream from the execution ground never reached their street (Basil, n.d.-a, Entry 11; Basil, n.d.-b; Madni, 1983/2013, p. 383).
+Both writers arrive at the same bleak yet clarifying conclusion: authoritarianism survives not merely because rulers hold daggers beneath their sleeves (*dashna tah-e-astin*), but because ordinary citizens accept *"the lie — the one that is obviously true, duhh"* and pretend the scream from the execution ground never reached their street (Bari, n.d.-a, Entry 11; Bari, n.d.-b; Madni, 1983/2013, p. 383).
 
 ---
 
 ## References
 
-Basil. (n.d.-a). *Writings* [Unpublished manuscript].
+Bari, B. S. (n.d.-a). *Writings*. https://home.basilsaeedbari.com
 
-Basil. (n.d.-b). *Reflection on Aziz Hamid Madni* [Unpublished manuscript].
+Bari, B. S. (n.d.-b). *Reflection on Aziz Hamid Madni*. GitHub. https://github.com/BasilSaeedBari/aziz-hamid-madni-archive/blob/main/08_Essays/author_reflections/Reflection_on_Aziz_Hamid_Madni.md
 
 Daily Pakistan. (2016, June 1). *Aziz Hamid Madni ek infiradiyat-pasand shair! (1)* [Aziz Hamid Madni, an individualist poet!]. https://dailypakistan.com.pk/01-Jun-2016/390742
 

@@ -73,17 +73,17 @@ Apart from these deliberate glimpses of organic persistence, Madni's emotional u
 
 ## 5. Dialogue with Contemporary Reflection (Basil's Perspective)
 
-Basil's writings exhibit a remarkably similar tension between realist disillusionment and constructive, hands-on stewardship—without slipping into naive solarpunk fantasy. In Entry 7 of *Writings.md*, Basil analyzes a well-meaning local beach-cleaning project that failed within a week because it fixed the visual symptom without solving human accountability or waste infrastructure (Basil, n.d.-a, Entry 7). Rather than giving up on sustainability, Basil explicitly argues in Entry 15 that *"Sustainability pays the bills, so does social work, so does humanitarian sciences"* and urges young builders to reject cynicism (*"Pakistan is destined to fail—meh"*) by designing better methodologies and solving concrete problems (Basil, n.d.-a, Entry 15).
+Basil's writings exhibit a remarkably similar tension between realist disillusionment and constructive, hands-on stewardship—without slipping into naive solarpunk fantasy. In Entry 7 of *Writings.md*, Basil analyzes a well-meaning local beach-cleaning project that failed within a week because it fixed the visual symptom without solving human accountability or waste infrastructure (Bari, n.d.-a, Entry 7). Rather than giving up on sustainability, Basil explicitly argues in Entry 15 that *"Sustainability pays the bills, so does social work, so does humanitarian sciences"* and urges young builders to reject cynicism (*"Pakistan is destined to fail—meh"*) by designing better methodologies and solving concrete problems (Bari, n.d.-a, Entry 15).
 
-Like Madni's *jumbish-e-numu* pushing through winter ice—and his Ghazal 38 insight that pain belongs to *gham-e-balidagi* (the ache of growing/blossoming) rather than hatred of the soil (*malal-e-zamin*) (Madni, n.d., Ghazal 38, Couplet 7; Basil, n.d.-b)—Basil's stance is pragmatic, grounded regeneration rather than glossy utopianism. Both reject despair without pretending the soil isn't hard.
+Like Madni's *jumbish-e-numu* pushing through winter ice—and his Ghazal 38 insight that pain belongs to *gham-e-balidagi* (the ache of growing/blossoming) rather than hatred of the soil (*malal-e-zamin*) (Madni, n.d., Ghazal 38, Couplet 7; Bari, n.d.-b)—Basil's stance is pragmatic, grounded regeneration rather than glossy utopianism. Both reject despair without pretending the soil isn't hard.
 
 ---
 
 ## References
 
-Basil. (n.d.-a). *Writings* [Unpublished manuscript].
+Bari, B. S. (n.d.-a). *Writings*. https://home.basilsaeedbari.com
 
-Basil. (n.d.-b). *Reflection on Aziz Hamid Madni* [Unpublished manuscript].
+Bari, B. S. (n.d.-b). *Reflection on Aziz Hamid Madni*. GitHub. https://github.com/BasilSaeedBari/aziz-hamid-madni-archive/blob/main/08_Essays/author_reflections/Reflection_on_Aziz_Hamid_Madni.md
 
 Daily Pakistan. (2016, June 1). *Aziz Hamid Madni ek infiradiyat-pasand shair! (1)* [Aziz Hamid Madni, an individualist poet!]. https://dailypakistan.com.pk/01-Jun-2016/390742
 

@@ -47,7 +47,7 @@ This resonates with Mill's (1863) hierarchy of experience: Madni refuses the pai
 
 ### B. Wine as Protest Against Moral Hypocrisy and Intellectual Paralysis
 
-In Ghazal 9, calling for wine is a polemical gesture against state-policed piety (*gham-e-kufr-o-din*) (Basil, n.d.-b):
+In Ghazal 9, calling for wine is a polemical gesture against state-policed piety (*gham-e-kufr-o-din*) (Bari, n.d.-b):
 
 > غلط بیاں یہ فضا مہر و کیں دروغ دروغ  
 > شراب لاؤ غم کفر و دیں دروغ دروغ  
@@ -83,23 +83,23 @@ Here, if any classical parallel holds, it is closer to Epicurus's (1926) warning
 
 ## 4. Boundaries of the Comparison (What Is *Not* Forced)
 
-Madni cannot be categorized as a hedonist in either the Cyrenaic sensory sense or the modern consumer sense. The prevailing emotional register of his corpus—captured in Ghazal 19 (*"jī hai bahut udaas tabī.at hazīñ bahut"*—"The heart is deeply downcast, the spirit exceedingly sorrowful")—is tragic, introspective, and sober (Madni, n.d., Ghazal 19, Couplet 1). His *mai-khana* is an anti-hypocrisy, anti-dogmatic space, not an endorsement of pleasure-maximization. Even when he welcomes a couple of rounds of the cup (*do ek to daur-e-jam chale*), it is to break the paralysis of over-theorizing existence (Basil, n.d.-b).
+Madni cannot be categorized as a hedonist in either the Cyrenaic sensory sense or the modern consumer sense. The prevailing emotional register of his corpus—captured in Ghazal 19 (*"jī hai bahut udaas tabī.at hazīñ bahut"*—"The heart is deeply downcast, the spirit exceedingly sorrowful")—is tragic, introspective, and sober (Madni, n.d., Ghazal 19, Couplet 1). His *mai-khana* is an anti-hypocrisy, anti-dogmatic space, not an endorsement of pleasure-maximization. Even when he welcomes a couple of rounds of the cup (*do ek to daur-e-jam chale*), it is to break the paralysis of over-theorizing existence (Bari, n.d.-b).
 
 ---
 
 ## 5. Dialogue with Contemporary Reflection (Basil's Perspective)
 
-Basil directly identifies consumer hedonism as one of the three pillars of contemporary decay: *"In a postmodern, neoliberal world driven by power, pleasure, and profit, it is a common reality that people do not easily change"* (Basil, n.d.-a, Entry 7). Across his notes, Basil wrestles with the temptation of curated distractions—endless social media scrolling that degrades cognition (Basil, n.d.-a, Entry 8), or seeking *"happiness solitude peace"* versus slipping into *"insanity, depression sadness"* through *"the act of letting"* (Basil, n.d.-a, Entry 1).
+Basil directly identifies consumer hedonism as one of the three pillars of contemporary decay: *"In a postmodern, neoliberal world driven by power, pleasure, and profit, it is a common reality that people do not easily change"* (Bari, n.d.-a, Entry 7). Across his notes, Basil wrestles with the temptation of curated distractions—endless social media scrolling that degrades cognition (Bari, n.d.-a, Entry 8), or seeking *"happiness solitude peace"* versus slipping into *"insanity, depression sadness"* through *"the act of letting"* (Bari, n.d.-a, Entry 1).
 
-Yet Basil's encounter with Madni's Ghazal 3 *maqta* (*kitab-e-mai* vs. *daur-e-jam*) draws out the healthy boundary between sterile intellectualism and genuine lived presence: *"I spend so much time analyzing the theory of living... that I forget I am actually standing inside the tavern, not writing a literature review on it"* (Basil, n.d.-b). Both Madni and Basil reject hedonic escapism ("power, pleasure, and profit"), while affirming that authentic human joy comes from simple connection, inner absorption (*masti-e-pinhan*), and actually living rather than merely theorizing life (Basil, n.d.-a, Entries 2, 4; Basil, n.d.-b).
+Yet Basil's encounter with Madni's Ghazal 3 *maqta* (*kitab-e-mai* vs. *daur-e-jam*) draws out the healthy boundary between sterile intellectualism and genuine lived presence: *"I spend so much time analyzing the theory of living... that I forget I am actually standing inside the tavern, not writing a literature review on it"* (Bari, n.d.-b). Both Madni and Basil reject hedonic escapism ("power, pleasure, and profit"), while affirming that authentic human joy comes from simple connection, inner absorption (*masti-e-pinhan*), and actually living rather than merely theorizing life (Bari, n.d.-a, Entries 2, 4; Bari, n.d.-b).
 
 ---
 
 ## References
 
-Basil. (n.d.-a). *Writings* [Unpublished manuscript].
+Bari, B. S. (n.d.-a). *Writings*. https://home.basilsaeedbari.com
 
-Basil. (n.d.-b). *Reflection on Aziz Hamid Madni* [Unpublished manuscript].
+Bari, B. S. (n.d.-b). *Reflection on Aziz Hamid Madni*. GitHub. https://github.com/BasilSaeedBari/aziz-hamid-madni-archive/blob/main/08_Essays/author_reflections/Reflection_on_Aziz_Hamid_Madni.md
 
 Daily Pakistan. (2016, June 1). *Aziz Hamid Madni ek infiradiyat-pasand shair! (1)* [Aziz Hamid Madni, an individualist poet!]. https://dailypakistan.com.pk/01-Jun-2016/390742
 

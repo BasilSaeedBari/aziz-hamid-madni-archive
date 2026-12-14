@@ -1,7 +1,7 @@
 # Aziz Hamid Madni and Technofeudalism
 
 **Connection Assessment:** **Minimal / Anachronistic for Madni Directly; Strong Structural Bridge via Basil**  
-Technofeudalism—a 2020s political-economic diagnosis of cloud platforms, algorithmic rents, and digital serfdom—is historically anachronistic to Aziz Hamid Madni (1922–1991), who died before the commercial World Wide Web existed (Varoufakis, 2023). Forcing Madni into a prophet of cloud capital would distort his historical context. What *does* exist in Madni's verse, however, is a sharp critique of **gatekeeper power (*siyasat-e-darban*)**, **tribute-demanding hierarchies**, and **parasitic intermediaries** that strip creators of agency—structural dynamics that Basil explicitly connects to twenty-first-century algorithmic and credentialist enclosures (Basil, n.d.-a, n.d.-b).
+Technofeudalism—a 2020s political-economic diagnosis of cloud platforms, algorithmic rents, and digital serfdom—is historically anachronistic to Aziz Hamid Madni (1922–1991), who died before the commercial World Wide Web existed (Varoufakis, 2023). Forcing Madni into a prophet of cloud capital would distort his historical context. What *does* exist in Madni's verse, however, is a sharp critique of **gatekeeper power (*siyasat-e-darban*)**, **tribute-demanding hierarchies**, and **parasitic intermediaries** that strip creators of agency—structural dynamics that Basil explicitly connects to twenty-first-century algorithmic and credentialist enclosures (Bari, n.d.-a, n.d.-b).
 
 ---
 
@@ -65,17 +65,17 @@ Madni never wrote about digital infrastructure, cloud rent, behavioral data extr
 
 ## 5. Dialogue with Contemporary Reflection (Basil's Perspective)
 
-Where Madni stops at pre-digital gatekeepers, Basil steps squarely into Varoufakis's (2023) technofeudal world. In *Writings.md*, Basil highlights empirical research showing that an AI model trained on the *type of social media content* 100 students consumed the night before an exam predicted their test scores within a 2% error margin—concluding that algorithmic feeds exert a deterministic, measurable steering force over human cognition (Basil, n.d.-a, Entry 8). This exemplifies what Varoufakis (2023) terms cloud capital's behavioral modification.
+Where Madni stops at pre-digital gatekeepers, Basil steps squarely into Varoufakis's (2023) technofeudal world. In *Writings.md*, Basil highlights empirical research showing that an AI model trained on the *type of social media content* 100 students consumed the night before an exam predicted their test scores within a 2% error margin—concluding that algorithmic feeds exert a deterministic, measurable steering force over human cognition (Bari, n.d.-a, Entry 8). This exemplifies what Varoufakis (2023) terms cloud capital's behavioral modification.
 
-Furthermore, Basil's *"Let's play a game"* satires describe a neo-feudal educational and economic enclosure in which youth are not autonomous market actors, but *"the subject"* and *"the sacrifice needed for the big brother to earn"*, trapped in student debt and laptop schemes while monopolies dictate what knowledge counts (Basil, n.d.-a, Entries 11–12). In his reflection on Madni, Basil explicitly bridges the two eras: *"In your 'Let's play society' pieces, the trap is infinitely more refined—debt, meritocracy, laptop schemes, social media feeds shaping cognition down to a 2% error margin"* (Basil, n.d.-b). Madni supplies the older moral resistance to gatekeepers (*siyasat-e-darban*) and rigged playbooks (*kitab-e-shatir*), while Basil supplies the diagnosis of their algorithmic descendants.
+Furthermore, Basil's *"Let's play a game"* satires describe a neo-feudal educational and economic enclosure in which youth are not autonomous market actors, but *"the subject"* and *"the sacrifice needed for the big brother to earn"*, trapped in student debt and laptop schemes while monopolies dictate what knowledge counts (Bari, n.d.-a, Entries 11–12). In his reflection on Madni, Basil explicitly bridges the two eras: *"In your 'Let's play society' pieces, the trap is infinitely more refined—debt, meritocracy, laptop schemes, social media feeds shaping cognition down to a 2% error margin"* (Bari, n.d.-b). Madni supplies the older moral resistance to gatekeepers (*siyasat-e-darban*) and rigged playbooks (*kitab-e-shatir*), while Basil supplies the diagnosis of their algorithmic descendants.
 
 ---
 
 ## References
 
-Basil. (n.d.-a). *Writings* [Unpublished manuscript].
+Bari, B. S. (n.d.-a). *Writings*. https://home.basilsaeedbari.com
 
-Basil. (n.d.-b). *Reflection on Aziz Hamid Madni* [Unpublished manuscript].
+Bari, B. S. (n.d.-b). *Reflection on Aziz Hamid Madni*. GitHub. https://github.com/BasilSaeedBari/aziz-hamid-madni-archive/blob/main/08_Essays/author_reflections/Reflection_on_Aziz_Hamid_Madni.md
 
 Encyclopedia Sindhiana. (n.d.). *Aziz Hamid Madni* (Entry No. 19144). Sindhi Language Authority. https://encyclopediasindhiana.org/article.php?Dflt=%D8%B9%D8%B2%D9%8A%D8%B2%20%D8%AD%D8%A7%D9%85%D8%AF%20%D9%85%D8%AF%D9%86%D9%8A
 

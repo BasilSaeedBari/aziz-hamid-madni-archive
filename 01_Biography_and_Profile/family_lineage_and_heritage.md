@@ -5,8 +5,8 @@
 
 ## 1. Exact Genealogical Relationship (نسبی رشتہ)
 
-- **Aziz Hamid Madni (عزیز حامد مدنی, 1922–1991)** is **Basil Saeed Bari's paternal great-great-uncle** (the brother of Basil's paternal great-grandfather).
-- **Basil Saeed Bari** is **Aziz Hamid Madni's great-grandnephew** (specifically, the grandson of Aziz Hamid Madni's nephew **Akhtar Saeed Hamid**, whom Aziz Hamid Madni raised and cared for after the early passing of Madni's brother).
+- **Aziz Hamid Madni (عزیز حامد مدنی, 1922–1991)** is **Basil Saeed Bari's paternal great-great-uncle** (the brother of Basil's paternal great-grandfather, **Saeed Hamid**).
+- **Basil Saeed Bari** is **Aziz Hamid Madni's great-grandnephew** (specifically, the grandson of Aziz Hamid Madni's nephew **Akhtar Saeed Hamid**, whom Aziz Hamid Madni raised and cared for after the early passing of Madni's brother, **Saeed Hamid**).
 
 ---
 
@@ -16,7 +16,7 @@
 flowchart TD
     MHS["Muhammad Hamid Siddiqui ('Saqi')<br/>محمد حامد صدیقی (تخلص: ساقی)"]
     MHS --> AHM["Aziz Hamid Madni (1922–1991)<br/>Unmarried; Poet, Critic & Broadcaster<br/>Paternal Great-Great-Uncle to Basil"]
-    MHS --> BRO["Aziz Hamid Madni's Brother<br/>(Basil's Paternal Great-Grandfather)<br/>Passed away early"]
+    MHS --> BRO["Saeed Hamid (سعید حامد)<br/>Aziz Hamid Madni's Brother<br/>(Basil's Paternal Great-Grandfather)<br/>Passed away early"]
     BRO --> ASH["Akhtar Saeed Hamid<br/>(Basil's Paternal Grandfather)<br/>Raised/cared for by Aziz Hamid Madni;<br/>passed away a few years ago"]
     BRO --> ZSS["Prof. Dr. Zafar Saeed Saify / Saifi<br/>(Basil's Paternal Great-Uncle)<br/>Ph.D. King's College London;<br/>Ex-VC University of Karachi;<br/>Editor, Kulliyat-e-Azeez Hamid Madani"]
     ASH --> ASA["Azfar Saeed Aazmi<br/>(Basil's Father)"]
@@ -30,11 +30,11 @@ flowchart TD
 
 ### A. Muhammad Hamid Siddiqui ("Saqi") — Patriarch
 - Poet and scholar in Raipur, British India; pupil of **Allama Shibli Nomani** and classmate and cricket teammate of **Maulana Muhammad Ali Jauhar**.
-- Father of **Aziz Hamid Madni** and his brother (Basil's paternal great-grandfather).
+- Father of **Aziz Hamid Madni** and **Saeed Hamid** (Basil's paternal great-grandfather).
 
-### B. Aziz Hamid Madni (1922–1991) & His Brother
+### B. Aziz Hamid Madni (1922–1991) & His Brother, Saeed Hamid
 - Aziz Hamid Madni never married (*mujarrad*).
-- Following the early passing of his brother (Basil's paternal great-grandfather), Aziz Hamid Madni became the guardian and caretaker of his brother's household—raising and supporting his nephews **Akhtar Saeed Hamid** (Basil's paternal grandfather) and **Zafar Saeed Saify** in Karachi.
+- Following the early passing of his brother **Saeed Hamid** (Basil's paternal great-grandfather), Aziz Hamid Madni became the guardian and caretaker of his brother's household—raising and supporting his nephews **Akhtar Saeed Hamid** (Basil's paternal grandfather) and **Zafar Saeed Saify** in Karachi.
 - Note on earlier published sources: *The Nation* (2021) noted Madni became family guardian after his elder brother's passing in 1976, and Urdu Wikipedia noted he also lived in Karachi after 1948 with Commissioner G. A. Madni.
 
 ### C. Prof. Dr. Zafar Saeed Saify (Saifi) — Great-Uncle & Living Historian
@@ -49,7 +49,7 @@ flowchart TD
   - **Direct Oral Source for Basil:** Prof. Dr. Zafar Saeed Saify—still living today in his elder years—personally transmitted the family history and literary knowledge of Aziz Hamid Madni to Basil Saeed Bari.
 
 ### D. Akhtar Saeed Hamid — Paternal Grandfather
-- Son of Aziz Hamid Madni's brother; cared for by Aziz Hamid Madni after his father's early death.
+- Son of **Saeed Hamid** (Aziz Hamid Madni's brother); cared for by Aziz Hamid Madni after his father's early death.
 - Passed away a few years ago.
 - Father of **Azfar Saeed Aazmi** (Basil's father) and **Dr. Qurratulain Tariq** (Basil's *Phupho*).
 
@@ -74,7 +74,7 @@ A central geographical anchor of the family's history is **PIB Colony (Pir Ilahi
 
 ## 5. اردو خلاصہ (Urdu Summary)
 
-- **نسبی تعلق:** **عزیز حامد مدنی**، **باسل سعید باری** کے پردادا (عزیز حامد مدنی کے بھائی) کے بھائی یعنی **پر چچا / بزرگ دادا زاد چچا (Paternal Great-Great-Uncle)** ہیں۔ باسل سعید باری ان کے بھتیجے **اختر سعید حامد** کے پوتے اور **اظفر سعید اعظمی** کے فرزند ہیں۔
-- **خاندانی کفالت:** باسل کے پردادا کے جلد انتقال کے بعد عزیز حامد مدنی نے اپنے بھتیجوں **اختر سعید حامد** (باسل کے دادا) اور **پروفیسر ڈاکٹر ظفر سعید سیفی** (باسل کے بزرگ چچا، پی ایچ ڈی کنگز کالج لندن و سابق وائس چانسلر جامعہ کراچی، مرتبِ *کلیاتِ عزیز حامد مدنی*) کی سرپرستی فرمائی۔
+- **نسبی تعلق:** **عزیز حامد مدنی**، **باسل سعید باری** کے پردادا **سعید حامد** (عزیز حامد مدنی کے بھائی) کے بھائی یعنی **پر چچا / بزرگ دادا زاد چچا (Paternal Great-Great-Uncle)** ہیں۔ باسل سعید باری ان کے بھتیجے **اختر سعید حامد** کے پوتے اور **اظفر سعید اعظمی** کے فرزند ہیں۔
+- **خاندانی کفالت:** باسل کے پردادا **سعید حامد** کے جلد انتقال کے بعد عزیز حامد مدنی نے اپنے بھتیجوں **اختر سعید حامد** (باسل کے دادا) اور **پروفیسر ڈاکٹر ظفر سعید سیفی** (باسل کے بزرگ چچا، پی ایچ ڈی کنگز کالج لندن و سابق وائس چانسلر جامعہ کراچی، مرتبِ *کلیاتِ عزیز حامد مدنی*) کی سرپرستی فرمائی۔
 - **پھوپھو کی ادبی خدمات:** اختر سعید حامد کی صاحبزادی اور باسل کی پھوپھو **ڈاکٹر قرۃ العین طارق** (پی ایچ ڈی اردو) نے عزیز حامد مدنی پر پہلی باقاعدہ کتاب *’’جن سے تری بزم میں تھے ہنگامے‘‘* (2011ء) سمیت متعدد تنقیدی و تحقیقی کتب تصنیف کیں۔
 - **مشترکہ خاندانی مسکن:** پورا خاندان **پی آئی بی کالونی (PIB Colony)، کراچی کے مکان نمبر 305 اور 304** میں مقیم رہا، جہاں عزیز حامد مدنی نے زندگی گزاری اور جہاں باسل سعید باری نے بھی اپنی عمر کے 18 برس تک قیام کیا۔

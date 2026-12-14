@@ -87,17 +87,17 @@ It would be anachronistic to read Madni as a technical critic of post-1990s neol
 
 ## 5. Dialogue with Contemporary Reflection (Basil's Perspective)
 
-Basil explicitly bridges Madni's late-century unease into the 2020s neoliberal condition, naming it directly: *"In a postmodern, neoliberal world driven by power, pleasure, and profit, it is a common reality that people do not easily change"* (Basil, n.d.-a, Entry 7). Across *Writings.md*, Basil documents how neoliberal meritocracy turns young people into tradable human capital burdened by debt and prestige anxiety: *"Let's play reality, where capitalism is king, you're not the product but certainly the one being traded. Haha, you're gen z"* (Basil, n.d.-a, Entry 12). He observes how students abandon intellectual curiosity because peers and relatives ask whether it will *"pay my bills"* (Basil, n.d.-a, Entry 15), and how poverty is moralized as personal failure (*"Agar gareeb paida howi ho Tou taqdeer hai, gareeb mare ho Tou tumhari Galti hai"*) (Basil, n.d.-a, Entry 16)—a classic neoliberal transfer of systemic blame onto the individual (Harvey, 2005).
+Basil explicitly bridges Madni's late-century unease into the 2020s neoliberal condition, naming it directly: *"In a postmodern, neoliberal world driven by power, pleasure, and profit, it is a common reality that people do not easily change"* (Bari, n.d.-a, Entry 7). Across *Writings.md*, Basil documents how neoliberal meritocracy turns young people into tradable human capital burdened by debt and prestige anxiety: *"Let's play reality, where capitalism is king, you're not the product but certainly the one being traded. Haha, you're gen z"* (Bari, n.d.-a, Entry 12). He observes how students abandon intellectual curiosity because peers and relatives ask whether it will *"pay my bills"* (Bari, n.d.-a, Entry 15), and how poverty is moralized as personal failure (*"Agar gareeb paida howi ho Tou taqdeer hai, gareeb mare ho Tou tumhari Galti hai"*) (Bari, n.d.-a, Entry 16)—a classic neoliberal transfer of systemic blame onto the individual (Harvey, 2005).
 
-In his direct reflection on Madni, Basil connects Ghazal 9's rejection of *rashk-e-raqiban* (envy-driven rivalry) to university acceptance scoreboards and LinkedIn metrics, and reads Ghazal 3's *naqsh-e-kitab-e-shatir* (the strategist's textbook) as today's optimized career funnel (Basil, n.d.-b). Yet Basil is not purely anti-market—he argues practically that passion and social work *can* be capitalized sustainably if one refuses hollow conformity (Basil, n.d.-a, Entry 15)—echoing Madni's plea not to abandon *hunar* (craft) even inside a market-obsessed city (Madni, n.d., Ghazal 3, Couplet 4).
+In his direct reflection on Madni, Basil connects Ghazal 9's rejection of *rashk-e-raqiban* (envy-driven rivalry) to university acceptance scoreboards and LinkedIn metrics, and reads Ghazal 3's *naqsh-e-kitab-e-shatir* (the strategist's textbook) as today's optimized career funnel (Bari, n.d.-b). Yet Basil is not purely anti-market—he argues practically that passion and social work *can* be capitalized sustainably if one refuses hollow conformity (Bari, n.d.-a, Entry 15)—echoing Madni's plea not to abandon *hunar* (craft) even inside a market-obsessed city (Madni, n.d., Ghazal 3, Couplet 4).
 
 ---
 
 ## References
 
-Basil. (n.d.-a). *Writings* [Unpublished manuscript].
+Bari, B. S. (n.d.-a). *Writings*. https://home.basilsaeedbari.com
 
-Basil. (n.d.-b). *Reflection on Aziz Hamid Madni* [Unpublished manuscript].
+Bari, B. S. (n.d.-b). *Reflection on Aziz Hamid Madni*. GitHub. https://github.com/BasilSaeedBari/aziz-hamid-madni-archive/blob/main/08_Essays/author_reflections/Reflection_on_Aziz_Hamid_Madni.md
 
 Daily Pakistan. (2016, June 1). *Aziz Hamid Madni ek infiradiyat-pasand shair! (1)* [Aziz Hamid Madni, an individualist poet!]. https://dailypakistan.com.pk/01-Jun-2016/390742
 

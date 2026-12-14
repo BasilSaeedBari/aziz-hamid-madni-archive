@@ -1,7 +1,7 @@
 # Aziz Hamid Madni and Ecosocialism
 
 **Connection Assessment:** **Indirect / Partial (Shared Labor Empathy and Ecological-Decay Grief, But Explicit Rejection of Labeled "-isms")**  
-Aziz Hamid Madni (1922–1991) was neither an ideological socialist nor an ecological-Marxist theorist; in fact, he explicitly wrote against attaching branded ideological names (*islamic*, *socialist*, etc.) to human solidarity (Basil, n.d.-b; Madni, 2013, p. 476). Yet because Madni absorbed both the Progressive Writers' legacy of empathy for laborers and a keen poetic sensitivity to devastated earth, drought, and poisoned air, his corpus intersects meaningfully—if indirectly—with ecosocialism's twin concerns: **human exploitation** and **environmental ruin** (Löwy, 2015).
+Aziz Hamid Madni (1922–1991) was neither an ideological socialist nor an ecological-Marxist theorist; in fact, he explicitly wrote against attaching branded ideological names (*islamic*, *socialist*, etc.) to human solidarity (Bari, n.d.-b; Madni, 2013, p. 476). Yet because Madni absorbed both the Progressive Writers' legacy of empathy for laborers and a keen poetic sensitivity to devastated earth, drought, and poisoned air, his corpus intersects meaningfully—if indirectly—with ecosocialism's twin concerns: **human exploitation** and **environmental ruin** (Löwy, 2015).
 
 ---
 
@@ -71,23 +71,23 @@ Crucially, however, Ghazal 3 explains why Madni never adopted "socialism" or any
 
 ## 4. Boundaries of the Comparison (What Is *Not* Forced)
 
-Ecosocialism is a structured, post-capitalist political economy rooted in Marxist ecological materialism, social ownership of production, and democratic eco-planning (Löwy, 2015). Madni neither proposes socialist economic planning nor aligns with an organized ecological-left movement. Having seen political slogans—including state and leftist banners in mid-century South Asia—disgraced in practice, he deliberately asks for a *daur-e-wafa be-nam* ("nameless era of fidelity") (Basil, n.d.-b). Thus, Madni shares ecosocialism's grief for a commodified, degraded earth and its dignity toward labor, while rejecting ideological labeling itself.
+Ecosocialism is a structured, post-capitalist political economy rooted in Marxist ecological materialism, social ownership of production, and democratic eco-planning (Löwy, 2015). Madni neither proposes socialist economic planning nor aligns with an organized ecological-left movement. Having seen political slogans—including state and leftist banners in mid-century South Asia—disgraced in practice, he deliberately asks for a *daur-e-wafa be-nam* ("nameless era of fidelity") (Bari, n.d.-b). Thus, Madni shares ecosocialism's grief for a commodified, degraded earth and its dignity toward labor, while rejecting ideological labeling itself.
 
 ---
 
 ## 5. Dialogue with Contemporary Reflection (Basil's Perspective)
 
-Basil shares both Madni's ecological concern and his skepticism toward hollow ideological labels and superficial activism. In Entry 7 of *Writings.md*, Basil directly critiques a failed beach-cleaning initiative that temporarily removed trash without addressing systemic infrastructure (overflowing bins) or corporate/social disregard for nature: *"In a society that disregards nature to pursue a disoriented idea of 'cool' rooted in ignorance of the rules, the result is destruction rather than preservation"* (Basil, n.d.-a, Entry 7). Meanwhile, in Entry 12, Basil mocks politicians who deflect blame onto *"the socialist commie (the guy with the brain)"* while exporting debt-burdened youth into global capitalism (Basil, n.d.-a, Entry 12).
+Basil shares both Madni's ecological concern and his skepticism toward hollow ideological labels and superficial activism. In Entry 7 of *Writings.md*, Basil directly critiques a failed beach-cleaning initiative that temporarily removed trash without addressing systemic infrastructure (overflowing bins) or corporate/social disregard for nature: *"In a society that disregards nature to pursue a disoriented idea of 'cool' rooted in ignorance of the rules, the result is destruction rather than preservation"* (Bari, n.d.-a, Entry 7). Meanwhile, in Entry 12, Basil mocks politicians who deflect blame onto *"the socialist commie (the guy with the brain)"* while exporting debt-burdened youth into global capitalism (Bari, n.d.-a, Entry 12).
 
-Where Löwy (2015) insists on systemic ecological transformation rather than individual consumer tokenism, Basil makes the identical structural point on Karachi's coastline: *"Cleaning the beach addressed the end goal but never the cause"* (Basil, n.d.-a, Entry 7). And in reflecting on Madni's *daur-e-wafa be-nam*, Basil affirms that genuine ecological and social care survives best when it escapes ideological branding and translates into concrete, accountable work (Basil, n.d.-a, Entry 15; Basil, n.d.-b).
+Where Löwy (2015) insists on systemic ecological transformation rather than individual consumer tokenism, Basil makes the identical structural point on Karachi's coastline: *"Cleaning the beach addressed the end goal but never the cause"* (Bari, n.d.-a, Entry 7). And in reflecting on Madni's *daur-e-wafa be-nam*, Basil affirms that genuine ecological and social care survives best when it escapes ideological branding and translates into concrete, accountable work (Bari, n.d.-a, Entry 15; Bari, n.d.-b).
 
 ---
 
 ## References
 
-Basil. (n.d.-a). *Writings* [Unpublished manuscript].
+Bari, B. S. (n.d.-a). *Writings*. https://home.basilsaeedbari.com
 
-Basil. (n.d.-b). *Reflection on Aziz Hamid Madni* [Unpublished manuscript].
+Bari, B. S. (n.d.-b). *Reflection on Aziz Hamid Madni*. GitHub. https://github.com/BasilSaeedBari/aziz-hamid-madni-archive/blob/main/08_Essays/author_reflections/Reflection_on_Aziz_Hamid_Madni.md
 
 Encyclopedia Sindhiana. (n.d.). *Aziz Hamid Madni* (Entry No. 19144). Sindhi Language Authority. https://encyclopediasindhiana.org/article.php?Dflt=%D8%B9%D8%B2%D9%8A%D8%B2%20%D8%AD%D8%A7%D9%85%D8%AF%20%D9%85%D8%AF%D9%86%D9%8A
 

@@ -75,17 +75,17 @@ Atticus Finch's definition of courage—fighting when you know you are defeated�
 
 ## 5. Dialogue with Contemporary Reflection (Basil's Perspective)
 
-Basil's writings intersect powerfully with Lee's (1960) courtroom tragedy and Madni's *maqtal*. In Entry 13 of *Writings.md*, Basil writes about real-world patriarchal violence against an innocent professional woman—a female doctor murdered because a man's ego could not bear her asking him to wait outside a door—and indicts the society that enables it: *"And together — we will eradicate the educated she"* (Basil, n.d.-a, Entry 13). Like Atticus Finch exposing how a town preserves its *"clean hands"* while letting the innocent bleed (Lee, 1960), Basil confronts *"The clean hands. The pure soul that quietly takes the lives of the innocent"* (Basil, n.d.-a, Entry 13).
+Basil's writings intersect powerfully with Lee's (1960) courtroom tragedy and Madni's *maqtal*. In Entry 13 of *Writings.md*, Basil writes about real-world patriarchal violence against an innocent professional woman—a female doctor murdered because a man's ego could not bear her asking him to wait outside a door—and indicts the society that enables it: *"And together — we will eradicate the educated she"* (Bari, n.d.-a, Entry 13). Like Atticus Finch exposing how a town preserves its *"clean hands"* while letting the innocent bleed (Lee, 1960), Basil confronts *"The clean hands. The pure soul that quietly takes the lives of the innocent"* (Bari, n.d.-a, Entry 13).
 
-At the same time, Basil shares Atticus's empathy for unseen outsiders (*"you never really understand a person until you consider things from his point of view"*) (Lee, 1960) in his encounter with the 85-year-old PhD bearing-seller (Basil, n.d.-a, Entry 4) and in his plea to call forgotten people because *"a human souls worth is not attached to worldly status"* (Basil, n.d.-a, Entry 2). Connecting this directly to Madni's Ghazal 3 (*khele to zara dushwar chale*) and Ghazal 9 (*teri gali mein khabar tak nahin*), Basil upholds the exact ethical refusal shared by Madni and Lee: never look away from the *maqtal* just to protect comfortable respectability (Basil, n.d.-b).
+At the same time, Basil shares Atticus's empathy for unseen outsiders (*"you never really understand a person until you consider things from his point of view"*) (Lee, 1960) in his encounter with the 85-year-old PhD bearing-seller (Bari, n.d.-a, Entry 4) and in his plea to call forgotten people because *"a human souls worth is not attached to worldly status"* (Bari, n.d.-a, Entry 2). Connecting this directly to Madni's Ghazal 3 (*khele to zara dushwar chale*) and Ghazal 9 (*teri gali mein khabar tak nahin*), Basil upholds the exact ethical refusal shared by Madni and Lee: never look away from the *maqtal* just to protect comfortable respectability (Bari, n.d.-b).
 
 ---
 
 ## References
 
-Basil. (n.d.-a). *Writings* [Unpublished manuscript].
+Bari, B. S. (n.d.-a). *Writings*. https://home.basilsaeedbari.com
 
-Basil. (n.d.-b). *Reflection on Aziz Hamid Madni* [Unpublished manuscript].
+Bari, B. S. (n.d.-b). *Reflection on Aziz Hamid Madni*. GitHub. https://github.com/BasilSaeedBari/aziz-hamid-madni-archive/blob/main/08_Essays/author_reflections/Reflection_on_Aziz_Hamid_Madni.md
 
 Daily Pakistan. (2016, June 1). *Aziz Hamid Madni ek infiradiyat-pasand shair! (1)* [Aziz Hamid Madni, an individualist poet!]. https://dailypakistan.com.pk/01-Jun-2016/390742
 

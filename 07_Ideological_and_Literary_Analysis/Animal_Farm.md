@@ -31,7 +31,7 @@ In Ghazal 3, Madni articulates the exact crisis at the heart of *Animal Farm*: o
 > This time let a fresh-breathed spring, an era of fidelity, go nameless.)  
 > — (Madni, 2013, p. 476; Madni, n.d., Ghazal 3, Couplet 8)
 
-Just as "Comrade," "Animalism," and "Freedom" in Orwell's (1945) fable are hollowed out by the pigs' propaganda, Madni observes that political and sacred banners in post-Partition Pakistan have been dragged through the mud—so genuine fidelity must operate *be-nam* (without an ideological brand name) (Basil, n.d.-b).
+Just as "Comrade," "Animalism," and "Freedom" in Orwell's (1945) fable are hollowed out by the pigs' propaganda, Madni observes that political and sacred banners in post-Partition Pakistan have been dragged through the mud—so genuine fidelity must operate *be-nam* (without an ideological brand name) (Bari, n.d.-b).
 
 ### B. The Illusion of the Homeland and Empty Politics of Loyalty
 
@@ -79,17 +79,17 @@ Orwell's *Animal Farm* (1945) is a tightly plotted, point-by-point satirical all
 
 ## 5. Dialogue with Contemporary Reflection (Basil's Perspective)
 
-Basil's writings echo *Animal Farm* with eerie directness. In Entry 13 of *Writings.md*, Basil stages a dialogue between corrupt authority and its enforcer that reads like Napoleon and Squealer explaining away terror: *"I'll be the high and mighty — I'll overlook the sins committed in your name / I'll let slide the crimes you leave behind / I'll cradle your hate like it's something holy"* (Basil, n.d.-a, Entry 13). In Entry 12, he explicitly names the *"sacrificial sheep"*—ordinary citizens/Gen-Z youth manipulated by leaders who pretend to protect them while selling them off (Basil, n.d.-a, Entry 12).
+Basil's writings echo *Animal Farm* with eerie directness. In Entry 13 of *Writings.md*, Basil stages a dialogue between corrupt authority and its enforcer that reads like Napoleon and Squealer explaining away terror: *"I'll be the high and mighty — I'll overlook the sins committed in your name / I'll let slide the crimes you leave behind / I'll cradle your hate like it's something holy"* (Bari, n.d.-a, Entry 13). In Entry 12, he explicitly names the *"sacrificial sheep"*—ordinary citizens/Gen-Z youth manipulated by leaders who pretend to protect them while selling them off (Bari, n.d.-a, Entry 12).
 
-Even more tellingly, in his reflection on Madni's *daur-e-wafa be-nam* (Ghazal 3), Basil writes: *"Every label we touch gets weaponized. Democracy, meritocracy, religion, nationalism, activism, 'Gen Z'... People commit crimes 'in the name of' justice, sacrifice, or faith"* (Basil, n.d.-b). Just as Orwell's (1945) sheep bleat slogans rewritten overnight while Madni calls for nameless fidelity, Basil insists that honesty begins only when we strip off the hijacked banners and confront *"us being the problem"* (Basil, n.d.-a, Entry 16; Basil, n.d.-b).
+Even more tellingly, in his reflection on Madni's *daur-e-wafa be-nam* (Ghazal 3), Basil writes: *"Every label we touch gets weaponized. Democracy, meritocracy, religion, nationalism, activism, 'Gen Z'... People commit crimes 'in the name of' justice, sacrifice, or faith"* (Bari, n.d.-b). Just as Orwell's (1945) sheep bleat slogans rewritten overnight while Madni calls for nameless fidelity, Basil insists that honesty begins only when we strip off the hijacked banners and confront *"us being the problem"* (Bari, n.d.-a, Entry 16; Bari, n.d.-b).
 
 ---
 
 ## References
 
-Basil. (n.d.-a). *Writings* [Unpublished manuscript].
+Bari, B. S. (n.d.-a). *Writings*. https://home.basilsaeedbari.com
 
-Basil. (n.d.-b). *Reflection on Aziz Hamid Madni* [Unpublished manuscript].
+Bari, B. S. (n.d.-b). *Reflection on Aziz Hamid Madni*. GitHub. https://github.com/BasilSaeedBari/aziz-hamid-madni-archive/blob/main/08_Essays/author_reflections/Reflection_on_Aziz_Hamid_Madni.md
 
 Daily Pakistan. (2016, June 1). *Aziz Hamid Madni ek infiradiyat-pasand shair! (1)* [Aziz Hamid Madni, an individualist poet!]. https://dailypakistan.com.pk/01-Jun-2016/390742
 

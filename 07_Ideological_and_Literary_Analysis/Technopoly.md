@@ -33,7 +33,7 @@ In Ghazal 3, Madni stages a direct confrontation between cold, calculating instr
 > Whatever move stands written in the chess-master's book, what use is it? / If you play, move boldly across hard squares; even if defeated, let your name endure a few days.)  
 > — (Madni, 2013, p. 476; Madni, n.d., Ghazal 3, Couplets 1, 7)
 
-In Postman's (1992) terms, *kitab-e-shatir* is the standardized technical manual of Technopoly—an optimized script that promises predictable success while draining human action of moral courage and originality (Basil, n.d.-b).
+In Postman's (1992) terms, *kitab-e-shatir* is the standardized technical manual of Technopoly—an optimized script that promises predictable success while draining human action of moral courage and originality (Bari, n.d.-b).
 
 ### B. The Power of Zero and Mechanical Accounting (*Kitaab ka Keeda*)
 
@@ -73,17 +73,17 @@ Postman's *Technopoly* (1992) analyzes specifically computerization, medical bur
 
 ## 5. Dialogue with Contemporary Reflection (Basil's Perspective)
 
-Basil stands squarely inside the full-blown *Technopoly* Postman (1992) warned of—and uses Madni's concepts to resist it. In *Writings.md*, Basil directly critiques a culture that mistakes statistical automation and standardized meritocracy for human wisdom: noting that people treat *"AI, a bunch of statistical math"* as an inevitability while failing to fix basic human responsibility (Basil, n.d.-a, Entry 16), warning students not to *"ask AI to think for me"* (Basil, n.d.-a, Entry 15), and exposing how an educational monopoly shifts *"the game from knowledge to making solutions"* and turns meritocracy into debt-backed servitude (Basil, n.d.-a, Entries 11–12).
+Basil stands squarely inside the full-blown *Technopoly* Postman (1992) warned of—and uses Madni's concepts to resist it. In *Writings.md*, Basil directly critiques a culture that mistakes statistical automation and standardized meritocracy for human wisdom: noting that people treat *"AI, a bunch of statistical math"* as an inevitability while failing to fix basic human responsibility (Bari, n.d.-a, Entry 16), warning students not to *"ask AI to think for me"* (Bari, n.d.-a, Entry 15), and exposing how an educational monopoly shifts *"the game from knowledge to making solutions"* and turns meritocracy into debt-backed servitude (Bari, n.d.-a, Entries 11–12).
 
-Even more directly, Basil's reflection on Ghazal 3 reads Madni's *naqsh-e-kitab-e-shatir* as an exact description of today's algorithmic technopoly: *"Today, the kitab-e-shatir is literally automated—optimized career funnels, standardized portfolios, AI-assisted shortcuts where people stop thinking for themselves"* (Basil, n.d.-b). Just as Postman (1992) proposes the "loving resistance fighter" who refuses to idolize technical efficiency, Basil and Madni champion *arz-e-hunar* (genuine craft), *dushwar* moves, and human connection untouched by sterile measurement (Basil, n.d.-a, Entry 2; Basil, n.d.-b; Madni, n.d., Ghazal 3, Couplets 4, 7).
+Even more directly, Basil's reflection on Ghazal 3 reads Madni's *naqsh-e-kitab-e-shatir* as an exact description of today's algorithmic technopoly: *"Today, the kitab-e-shatir is literally automated—optimized career funnels, standardized portfolios, AI-assisted shortcuts where people stop thinking for themselves"* (Bari, n.d.-b). Just as Postman (1992) proposes the "loving resistance fighter" who refuses to idolize technical efficiency, Basil and Madni champion *arz-e-hunar* (genuine craft), *dushwar* moves, and human connection untouched by sterile measurement (Bari, n.d.-a, Entry 2; Bari, n.d.-b; Madni, n.d., Ghazal 3, Couplets 4, 7).
 
 ---
 
 ## References
 
-Basil. (n.d.-a). *Writings* [Unpublished manuscript].
+Bari, B. S. (n.d.-a). *Writings*. https://home.basilsaeedbari.com
 
-Basil. (n.d.-b). *Reflection on Aziz Hamid Madni* [Unpublished manuscript].
+Bari, B. S. (n.d.-b). *Reflection on Aziz Hamid Madni*. GitHub. https://github.com/BasilSaeedBari/aziz-hamid-madni-archive/blob/main/08_Essays/author_reflections/Reflection_on_Aziz_Hamid_Madni.md
 
 Daily Pakistan. (2016, June 1). *Aziz Hamid Madni ek infiradiyat-pasand shair! (1)* [Aziz Hamid Madni, an individualist poet!]. https://dailypakistan.com.pk/01-Jun-2016/390742
 

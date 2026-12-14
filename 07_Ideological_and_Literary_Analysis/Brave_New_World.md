@@ -76,17 +76,17 @@ Like John clinging to Shakespeare against Mustapha Mond's tranquilizers (Huxley,
 
 ## 5. Dialogue with Contemporary Reflection (Basil's Perspective)
 
-Basil directly engages Huxley's central nightmare—conditioning people into pacified ease until they lose the hunger to choose or care. In his introduction to *Reflection on Aziz Hamid Madni*, Basil frames the shared mission of both Madni and himself as *"trying to stay awake inside a city that constantly rewards going numb"* (Basil, n.d.-b). Across *Writings.md*, Basil dissects modern digital *soma*: curated social feeds shaping cognition down to 2% error (Basil, n.d.-a, Entry 8), *"the idea of being nonchalant"* and *"Acceptance of below the bare minimum"* in Pakistani civic life (Basil, n.d.-a, Entry 15), and people choosing comfortable blindness because *"you kill dressed up as ease"* (Basil, n.d.-a, Entry 13).
+Basil directly engages Huxley's central nightmare—conditioning people into pacified ease until they lose the hunger to choose or care. In his introduction to *Reflection on Aziz Hamid Madni*, Basil frames the shared mission of both Madni and himself as *"trying to stay awake inside a city that constantly rewards going numb"* (Bari, n.d.-b). Across *Writings.md*, Basil dissects modern digital *soma*: curated social feeds shaping cognition down to 2% error (Bari, n.d.-a, Entry 8), *"the idea of being nonchalant"* and *"Acceptance of below the bare minimum"* in Pakistani civic life (Bari, n.d.-a, Entry 15), and people choosing comfortable blindness because *"you kill dressed up as ease"* (Bari, n.d.-a, Entry 13).
 
-Like John the Savage choosing suffering and freedom over engineered comfort (Huxley, 1932), Basil refuses painless apathy—even admitting that the *"luxury"* of choice *"eats me alive"* while defending Sisyphus's right to keep pushing his boulder (Basil, n.d.-a, Entry 3). Reading Madni's *aish-e-malal* alongside Basil's reflections highlights a continuous ethical line: staying painfully awake is preferable to comfortable sleep.
+Like John the Savage choosing suffering and freedom over engineered comfort (Huxley, 1932), Basil refuses painless apathy—even admitting that the *"luxury"* of choice *"eats me alive"* while defending Sisyphus's right to keep pushing his boulder (Bari, n.d.-a, Entry 3). Reading Madni's *aish-e-malal* alongside Basil's reflections highlights a continuous ethical line: staying painfully awake is preferable to comfortable sleep.
 
 ---
 
 ## References
 
-Basil. (n.d.-a). *Writings* [Unpublished manuscript].
+Bari, B. S. (n.d.-a). *Writings*. https://home.basilsaeedbari.com
 
-Basil. (n.d.-b). *Reflection on Aziz Hamid Madni* [Unpublished manuscript].
+Bari, B. S. (n.d.-b). *Reflection on Aziz Hamid Madni*. GitHub. https://github.com/BasilSaeedBari/aziz-hamid-madni-archive/blob/main/08_Essays/author_reflections/Reflection_on_Aziz_Hamid_Madni.md
 
 Encyclopedia Sindhiana. (n.d.). *Aziz Hamid Madni* (Entry No. 19144). Sindhi Language Authority. https://encyclopediasindhiana.org/article.php?Dflt=%D8%B9%D8%B2%D9%8A%D8%B2%20%D8%AD%D8%A7%D9%85%D8%AF%20%D9%85%D8%AF%D9%86%D9%8A
 

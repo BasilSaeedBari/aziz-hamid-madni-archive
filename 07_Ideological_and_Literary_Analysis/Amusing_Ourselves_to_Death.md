@@ -1,7 +1,7 @@
 # Aziz Hamid Madni and *Amusing Ourselves to Death*
 
 **Connection Assessment:** **Moderate / Historically Inferred (Media Distortion, Resistance to *Tamasha*, and Public Distraction)**  
-Neil Postman's *Amusing Ourselves to Death* (1985) appeared six years before Aziz Hamid Madni's (1922–1991) death, examining American television's transformation of politics, religion, and journalism into trivial show business (Postman, 1985). Madni was not a Western television critic; he was a veteran radio executive in Pakistan (1950–1982) who famously disliked theatrical performance even when reciting his own poetry (*Daily Pakistan*, 2016; *Encyclopedia Sindhiana*, n.d.). Yet Madni's verses fiercely critique **public spectacle (*tamasha*)**, **corrupted journalism (*kazib sahafat*)**, and **the trivialization of truth**—themes that align remarkably with Postman's warning and reach full relevance in Basil's critique of 2020s social media (Basil, n.d.-a, n.d.-b; Madni, n.d., Ghazal 6, Ghazal 42; Postman, 1985).
+Neil Postman's *Amusing Ourselves to Death* (1985) appeared six years before Aziz Hamid Madni's (1922–1991) death, examining American television's transformation of politics, religion, and journalism into trivial show business (Postman, 1985). Madni was not a Western television critic; he was a veteran radio executive in Pakistan (1950–1982) who famously disliked theatrical performance even when reciting his own poetry (*Daily Pakistan*, 2016; *Encyclopedia Sindhiana*, n.d.). Yet Madni's verses fiercely critique **public spectacle (*tamasha*)**, **corrupted journalism (*kazib sahafat*)**, and **the trivialization of truth**—themes that align remarkably with Postman's warning and reach full relevance in Basil's critique of 2020s social media (Bari, n.d.-a, n.d.-b; Madni, n.d., Ghazal 6, Ghazal 42; Postman, 1985).
 
 ---
 
@@ -61,17 +61,17 @@ Postman's (1985) thesis specifically targets commercial, capitalist American tel
 
 ## 5. Dialogue with Contemporary Reflection (Basil's Perspective)
 
-Basil brings Postman's (1985) exact Huxleyan-media diagnosis straight into 2020s Gen-Z life in Pakistan. In Entry 8 of *Writings.md*, Basil cites a predictive AI study on 100 students' social media consumption: *"Key point here is they didnt ONLY use the amount of time spent on social media, rather the content that the students where consuming... THERE EXISTS A CORRELATION, BETWEEN THE CONTENT YOU CONSUME, AND THE MARKS YOU ARE ABOUT TO RECEIVE IN YOUR NEXT TEST"* (Basil, n.d.-a, Entry 8). Postman's core claim—that the *form and quality of media we consume* silently reshapes cognitive capacity (Postman, 1985)—is here demonstrated statistically.
+Basil brings Postman's (1985) exact Huxleyan-media diagnosis straight into 2020s Gen-Z life in Pakistan. In Entry 8 of *Writings.md*, Basil cites a predictive AI study on 100 students' social media consumption: *"Key point here is they didnt ONLY use the amount of time spent on social media, rather the content that the students where consuming... THERE EXISTS A CORRELATION, BETWEEN THE CONTENT YOU CONSUME, AND THE MARKS YOU ARE ABOUT TO RECEIVE IN YOUR NEXT TEST"* (Bari, n.d.-a, Entry 8). Postman's core claim—that the *form and quality of media we consume* silently reshapes cognitive capacity (Postman, 1985)—is here demonstrated statistically.
 
-Moreover, Basil repeatedly describes modern public life as a theatrical distraction masking real harm: calling patriarchal impunity *"The circus act for every average he"* (Basil, n.d.-a, Entry 13), warning students to *"silence the noise and geek out"* instead of obsessing over curated social-media *"self image"* (Basil, n.d.-a, Entry 15), and writing in his Madni reflection that *"tragedy [is treated] as background scroll"* (Basil, n.d.-b). Together, Postman (1985), Madni, and Basil converge on one warning: when truth becomes *tamasha* and scroll-content, only disciplined attention (*hunar*, deep study) keeps the mind free.
+Moreover, Basil repeatedly describes modern public life as a theatrical distraction masking real harm: calling patriarchal impunity *"The circus act for every average he"* (Bari, n.d.-a, Entry 13), warning students to *"silence the noise and geek out"* instead of obsessing over curated social-media *"self image"* (Bari, n.d.-a, Entry 15), and writing in his Madni reflection that *"tragedy [is treated] as background scroll"* (Bari, n.d.-b). Together, Postman (1985), Madni, and Basil converge on one warning: when truth becomes *tamasha* and scroll-content, only disciplined attention (*hunar*, deep study) keeps the mind free.
 
 ---
 
 ## References
 
-Basil. (n.d.-a). *Writings* [Unpublished manuscript].
+Bari, B. S. (n.d.-a). *Writings*. https://home.basilsaeedbari.com
 
-Basil. (n.d.-b). *Reflection on Aziz Hamid Madni* [Unpublished manuscript].
+Bari, B. S. (n.d.-b). *Reflection on Aziz Hamid Madni*. GitHub. https://github.com/BasilSaeedBari/aziz-hamid-madni-archive/blob/main/08_Essays/author_reflections/Reflection_on_Aziz_Hamid_Madni.md
 
 Daily Pakistan. (2016, June 1). *Aziz Hamid Madni ek infiradiyat-pasand shair! (1)* [Aziz Hamid Madni, an individualist poet!]. https://dailypakistan.com.pk/01-Jun-2016/390742
 

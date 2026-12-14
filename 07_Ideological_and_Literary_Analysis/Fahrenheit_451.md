@@ -71,17 +71,17 @@ Bradbury's *Fahrenheit 451* (1953) was written specifically in response to post-
 
 ## 5. Dialogue with Contemporary Reflection (Basil's Perspective)
 
-Basil's writings update Bradbury's and Madni's anxiety over dying curiosity for the 2020s university and social-media landscape. In Entry 16 of *Writings.md*, Basil laments the same collapse of deep reading that horrified both Bradbury and Madni: *"Almost nothing in modern day is properly studied, documented, understood and then judged upon"* (Basil, n.d.-a, Entry 16). In Entry 15, he pleads with Pakistani students not to surrender their minds to rote degrees or automated shortcuts—*"I can't innovate and find my own tips and tricks so I'll just ask AI to think for me"*—and recalls that humanity is *"the accumulation of trillions of thoughts before you"* (Basil, n.d.-a, Entry 15), echoing Madni's reverence for *danish-e-kohna* (ancient wisdom) in *Kitaab ka Keeda* (Madni, n.d., *Kitaab ka Keeda*, Line 19).
+Basil's writings update Bradbury's and Madni's anxiety over dying curiosity for the 2020s university and social-media landscape. In Entry 16 of *Writings.md*, Basil laments the same collapse of deep reading that horrified both Bradbury and Madni: *"Almost nothing in modern day is properly studied, documented, understood and then judged upon"* (Bari, n.d.-a, Entry 16). In Entry 15, he pleads with Pakistani students not to surrender their minds to rote degrees or automated shortcuts—*"I can't innovate and find my own tips and tricks so I'll just ask AI to think for me"*—and recalls that humanity is *"the accumulation of trillions of thoughts before you"* (Bari, n.d.-a, Entry 15), echoing Madni's reverence for *danish-e-kohna* (ancient wisdom) in *Kitaab ka Keeda* (Madni, n.d., *Kitaab ka Keeda*, Line 19).
 
-Like Clarisse awakening Montag in *Fahrenheit 451* (Bradbury, 1953), Basil celebrates the 85-year-old bearing-seller PhD sitting quietly *"reading a book, in a corner shop that was 3 ft by 5 ft"*—a living guardian of forgotten knowledge inside a distracted marketplace (Basil, n.d.-a, Entry 4). Together, Madni and Basil warn that when libraries sit deserted and journalism turns to ash, keeping the *taḳhtī* of truth alive becomes an act of rebellion (Basil, n.d.-b).
+Like Clarisse awakening Montag in *Fahrenheit 451* (Bradbury, 1953), Basil celebrates the 85-year-old bearing-seller PhD sitting quietly *"reading a book, in a corner shop that was 3 ft by 5 ft"*—a living guardian of forgotten knowledge inside a distracted marketplace (Bari, n.d.-a, Entry 4). Together, Madni and Basil warn that when libraries sit deserted and journalism turns to ash, keeping the *taḳhtī* of truth alive becomes an act of rebellion (Bari, n.d.-b).
 
 ---
 
 ## References
 
-Basil. (n.d.-a). *Writings* [Unpublished manuscript].
+Bari, B. S. (n.d.-a). *Writings*. https://home.basilsaeedbari.com
 
-Basil. (n.d.-b). *Reflection on Aziz Hamid Madni* [Unpublished manuscript].
+Bari, B. S. (n.d.-b). *Reflection on Aziz Hamid Madni*. GitHub. https://github.com/BasilSaeedBari/aziz-hamid-madni-archive/blob/main/08_Essays/author_reflections/Reflection_on_Aziz_Hamid_Madni.md
 
 Bradbury, R. (1953). *Fahrenheit 451*. Ballantine Books.
 

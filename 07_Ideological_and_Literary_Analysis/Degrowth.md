@@ -55,17 +55,17 @@ Degrowth is a macroeconomic program designed primarily for over-consuming indust
 
 ## 5. Dialogue with Contemporary Reflection (Basil's Perspective)
 
-Basil's writings reflect this exact dual tension between **anti-consumerist simplicity** and **frustration with infrastructural scarcity**. In Entry 4 of *Writings.md*, Basil experiences Karachi's acute material shortage—unable to find basic screws or circuits for an engineering project—only to discover his profoundest "infinity stones" insight inside a tiny 3-by-5-foot cubbyhole where an 85-year-old PhD sells simple mechanical bearings out of devotion to his late son's memory: *"Maybe that is what our infinity stones are. Not material things that can grant immeasurable ability, rather simple realities of others that remind us for our own simplicity"* (Basil, n.d.-a, Entry 4). As Basil notes in his reflection on Madni, that discovery directly mirrors Ghazal 9's *masti-e-pinhan* (Basil, n.d.-b).
+Basil's writings reflect this exact dual tension between **anti-consumerist simplicity** and **frustration with infrastructural scarcity**. In Entry 4 of *Writings.md*, Basil experiences Karachi's acute material shortage—unable to find basic screws or circuits for an engineering project—only to discover his profoundest "infinity stones" insight inside a tiny 3-by-5-foot cubbyhole where an 85-year-old PhD sells simple mechanical bearings out of devotion to his late son's memory: *"Maybe that is what our infinity stones are. Not material things that can grant immeasurable ability, rather simple realities of others that remind us for our own simplicity"* (Bari, n.d.-a, Entry 4). As Basil notes in his reflection on Madni, that discovery directly mirrors Ghazal 9's *masti-e-pinhan* (Bari, n.d.-b).
 
-Conversely, just as Madni felt *gham-e-balidagi*—the ache of trying to blossom in constrained ground (Basil, n.d.-b)—Basil openly feels the friction of lacking the machine shops and hardware access that 16-year-old MIT applicants take for granted, while rejecting hollow wealth-chasing (*"If your sole objective in life is nothing but to earn, you are living an extremely sad life"*) (Basil, n.d.-a, Entries 15, 18). Neither Madni nor Basil idolizes endless accumulation; both measure human worth outside material status (*"a human souls worth is not attached to worldly status"*) (Basil, n.d.-a, Entry 2).
+Conversely, just as Madni felt *gham-e-balidagi*—the ache of trying to blossom in constrained ground (Bari, n.d.-b)—Basil openly feels the friction of lacking the machine shops and hardware access that 16-year-old MIT applicants take for granted, while rejecting hollow wealth-chasing (*"If your sole objective in life is nothing but to earn, you are living an extremely sad life"*) (Bari, n.d.-a, Entries 15, 18). Neither Madni nor Basil idolizes endless accumulation; both measure human worth outside material status (*"a human souls worth is not attached to worldly status"*) (Bari, n.d.-a, Entry 2).
 
 ---
 
 ## References
 
-Basil. (n.d.-a). *Writings* [Unpublished manuscript].
+Bari, B. S. (n.d.-a). *Writings*. https://home.basilsaeedbari.com
 
-Basil. (n.d.-b). *Reflection on Aziz Hamid Madni* [Unpublished manuscript].
+Bari, B. S. (n.d.-b). *Reflection on Aziz Hamid Madni*. GitHub. https://github.com/BasilSaeedBari/aziz-hamid-madni-archive/blob/main/08_Essays/author_reflections/Reflection_on_Aziz_Hamid_Madni.md
 
 Daily Pakistan. (2016, June 1). *Aziz Hamid Madni ek infiradiyat-pasand shair! (1)* [Aziz Hamid Madni, an individualist poet!]. https://dailypakistan.com.pk/01-Jun-2016/390742
 
